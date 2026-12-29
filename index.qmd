@@ -1,0 +1,29 @@
+---
+title: "Budget time to caption class reunion photos"
+description: "A simple sample-based estimate for dating and captioning class reunion photographs."
+author: "Album Map"
+format:
+  html:
+    theme: flatly
+    toc: false
+---
+
+Choose ten photos across different people, years, and events. Time how long it takes to write down a year or range, the event, and any names you can verify. Keep unknown names blank or mark them for review.
+
+## Make two estimates
+
+Measure photos you can identify now separately from photos that need a second look. In this example, a known photo takes 45 seconds. A photo that needs checking takes 90 seconds, assuming the information is available during the session. These are planning assumptions.
+
+| Photos to caption | All details at hand | Three in ten need checking |
+|---:|---:|---:|
+| 20 | 15 minutes | about 20 minutes |
+| 40 | 30 minutes | 39 minutes |
+| 60 | 45 minutes | about 59 minutes |
+
+For the last column, multiply the photos you can identify by 45 seconds and the photos that need checking by 90 seconds. For 40 photos, that is `28 × 45 + 12 × 90 = 2,340 seconds`, or 39 minutes.
+
+## Give the follow-ups their own list
+
+Write the photo number, the specific question, and the name of one person who might know. A question such as “Was this the 1999 or 2000 spring concert?” is easier to answer than “When was this?” Set aside a separate session for replies.
+
+If classmates are still contributing, use one [shared photo album](https://albummap.com/shared-photo-album) and ask contributors to add year and event notes when they submit. Check with people pictured before sending the slideshow to a wider audience.
